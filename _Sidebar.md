@@ -1,7 +1,6 @@
 
 #### CREDITOS BANCARIOS
-* [RequerimientoS](Requerimientos)
-* [Requisitos](Requisitos)
+* [Requisitos](Requerimientos)
 * [Listado de Casos de Uso](Casos-de-Uso)
 * [Diseño - Diagrama de clases](Diagrama-clases)
 
