@@ -12,7 +12,7 @@
 | Requerimiento  base  | CB01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup|![image](https://user-images.githubusercontent.com/101658121/160643799-56587521-ede1-4359-b7a4-c5af9d501e69.png)|
+| Mockup|![image](https://user-images.githubusercontent.com/101658121/160645354-ffc7031c-cbed-4fdd-8dee-3f6fc189f7fd.png)|
 
 ## Flujo
 
