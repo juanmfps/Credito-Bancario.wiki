@@ -1,1 +1,1 @@
-Welcome to the Credito-Bancario wiki!
+Esta aplicación se trata en poder calcular el credito bancario pago por cuotas mensuales a base de intereses con diferentes tasas.
