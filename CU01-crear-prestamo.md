@@ -9,7 +9,7 @@
 | Datos entrada| numero de identificación, nombre completo, dinero a prestar, cantidad de meses del prestamo |
 | Datos salida| N/A |
 | Actor | usuario |
-| Requerimiento  base  | CB01|
+| Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup|![image](https://user-images.githubusercontent.com/101658121/160645354-ffc7031c-cbed-4fdd-8dee-3f6fc189f7fd.png)|
