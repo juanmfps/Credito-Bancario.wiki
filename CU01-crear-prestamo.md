@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Juan Avila - 28/03/2022 |
 | Nombre | Crear Prestamo |
-| Descripción | Crear un prestamo con los datos, numero de identificacion, nombre completo y dinero a prestar; con las diferentes cuotas a pagar dependiendo de la tasa de interes(1.5 <= 06 meses, 2.5 a 12 meses, 3.5 a 24 meses, y 4.5 mas de 24 meses)|
+| Descripción | Crear un prestamo con los datos, numero de identificacion, nombre completo, suma a prestar y cantidad de meses al credito; con las diferentes cuotas a pagar dependiendo de la tasa de interes(1.5 <= 06 meses, 2.5 a 12 meses, 3.5 a 24 meses, y 4.5 mas de 24 meses)|
 | Datos entrada| numero de identificación, nombre completo, dinero a prestar, cantidad de meses del prestamo |
 | Datos salida| N/A |
 | Actor | usuario |
