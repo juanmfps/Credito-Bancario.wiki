@@ -8,17 +8,16 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | Tener un perfil creado exitosamente esto para poder buscar cada usuario dependiendo de su CC.|
 | Postcondiciones | N/A |
-| Mockup|![image](https://user-images.githubusercontent.com/101658121/169166788-95b45127-9643-4434-ba3e-c885238a4d30.png)|
+| Mockup|![image](https://user-images.githubusercontent.com/101658121/169167488-d98f4107-6147-49b5-bcb5-2d3340a16641.png)|
 
 ## Flujo
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Registrar los datos entrada |  |
+| 1. Verificar el dato de entrada "Cedula de Ciudadania" |  |
 | 2. Hacer click sobre botón "INFO USUARIO"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar cantidad de meses que se pide el préstamo.|
-| | 5. Validar el tipo de interés que se le aplicara.|
-| | 6. Generar el mensaje con la cuota a pagar dependiendo los meses. |
+| | 4. Dar la informacion al usuario encontrada en el sistema.|
+
 
 ## Excepciones
 
@@ -26,4 +25,4 @@
 | -----| ---- |
 | 3. Los datos no son vacíos | 3.1. No almaceno  |
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de aproximar préstamo|
+|  | 3.3. Volver a la pantalla de "INFO USUARIO".|
