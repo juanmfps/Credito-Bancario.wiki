@@ -10,7 +10,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | Tener un perfil creado en el sistema para poder crear el prestamo.|
 | Postcondiciones | N/A |
-| Mockup|![image](https://user-images.githubusercontent.com/101658121/164355562-8e1e1d8a-2683-47a0-887c-9050c9bb736e.png)|
+| Mockup|![image](https://user-images.githubusercontent.com/101658121/169166788-95b45127-9643-4434-ba3e-c885238a4d30.png)|
 
 ## Flujo
 
