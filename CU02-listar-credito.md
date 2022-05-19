@@ -4,7 +4,7 @@
 | Nombre | Listar Credito |
 | Descripción |En esta accion se lograra ver la cuota mes a mes a pagar dependiendo la cantidad de meses, es decir si el usuario decide el credito a 1 meses se mostrara su cuota dependiendo a ese mes, pero si el usuario toma a n meses, se le mostrara el credito a esa cantidad de meses.|
 | Datos salida| cantidad de meses credito y cuota mes a mes del credito. |
-| Actor | usuario |
+| Actor | Valentina Neira |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | Tener un perfil creado en el sistema para poder crear el prestamo.|
 | Postcondiciones | N/A |
