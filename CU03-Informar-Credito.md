@@ -3,8 +3,8 @@
 | -----| ---- |
 | Autor | Juan Avila - 15/05/2022 |
 | Nombre | Informar Credito|
-| Descripción |En este campo el sistema le brindara al usuario toda la informacion correspondiente al credito como, cuantas cuotas debe, cuantas cuotas ya estan pagas, el interes que se le aplica a su credito y su informacion personal digitada en la primer ventana; este campo se podra verificar por medio de la cedula de ciudadania de cada usuario. |
-| Actor | usuario |
+| Descripción |En esta accion el sistema le brindara al usuario toda la informacion correspondiente al credito como, cuantas cuotas debe, cuantas cuotas ya estan pagas, el interes que se le aplica a su credito y su informacion personal digitada en la primer ventana; este campo se podra verificar por medio de la cedula de ciudadania de cada usuario. |
+| Actor | Valentina Neira |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | Tener un perfil creado exitosamente esto para poder buscar cada usuario dependiendo de su CC.|
 | Postcondiciones | N/A |
