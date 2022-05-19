@@ -6,7 +6,7 @@
 | Descripción |En esta accion el sistema le brindara al usuario toda la informacion correspondiente al credito como, cuantas cuotas debe, cuantas cuotas ya estan pagas, el interes que se le aplica a su credito y su informacion personal digitada en la primer ventana; este campo se podra verificar por medio de la cedula de ciudadania de cada usuario. |
 | Actor | Valentina Neira |
 | Requerimiento  base  | RQ01|
-| Precondiciones  | Tener un perfil creado exitosamente esto para poder buscar cada usuario dependiendo de su CC.|
+| Precondiciones  | Tener un perfil creado exitosamente, esto para poder buscar cada usuario dependiendo de su CC.|
 | Postcondiciones | N/A |
 | Mockup|![image](https://user-images.githubusercontent.com/101658121/169167488-d98f4107-6147-49b5-bcb5-2d3340a16641.png)|
 
