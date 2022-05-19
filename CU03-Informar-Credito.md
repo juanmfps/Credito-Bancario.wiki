@@ -14,7 +14,7 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Verificar el dato de entrada "Cedula de Ciudadania" |  |
+| 1. Verificar el dato de entrada "identificacion" |  |
 | 2. Hacer click sobre botón "INFO USUARIO"| 3. Validar que los datos no estén vacíos  |
 | | 4. Dar la informacion al usuario encontrada en el sistema.|
 
