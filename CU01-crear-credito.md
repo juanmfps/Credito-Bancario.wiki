@@ -5,7 +5,7 @@
 | Descripción | Crear un credito con los datos, numero de identificacion, nombre completo, suma a prestar y cantidad de meses al credito; con las diferentes cuotas a pagar dependiendo de la tasa de interes(1.5 <= 06 meses, 2.5 a 12 meses, 3.5 a 24 meses, y 4.5 mas de 24 meses)|
 | Datos entrada| numero de identificación, nombre completo, dinero a prestar, cantidad de meses del credito |
 | Datos salida| N/A |
-| Actor | usuario |
+| Actor | Valentina Neira |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
