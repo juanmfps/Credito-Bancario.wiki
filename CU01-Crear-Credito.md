@@ -4,9 +4,9 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Avila - 28/03/2022 |
-| Nombre | Crear Prestamo |
-| Descripción | Crear un prestamo con los datos, numero de identificacion, nombre completo, suma a prestar y cantidad de meses al credito; con las diferentes cuotas a pagar dependiendo de la tasa de interes(1.5 <= 06 meses, 2.5 a 12 meses, 3.5 a 24 meses, y 4.5 mas de 24 meses)|
-| Datos entrada| numero de identificación, nombre completo, dinero a prestar, cantidad de meses del prestamo |
+| Nombre | Crear Credito |
+| Descripción | Crear un credito con los datos, numero de identificacion, nombre completo, suma a prestar y cantidad de meses al credito; con las diferentes cuotas a pagar dependiendo de la tasa de interes(1.5 <= 06 meses, 2.5 a 12 meses, 3.5 a 24 meses, y 4.5 mas de 24 meses)|
+| Datos entrada| numero de identificación, nombre completo, dinero a prestar, cantidad de meses del credito |
 | Datos salida| N/A |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
@@ -30,6 +30,6 @@
 | -----| ---- |
 | 3. Los datos no son vacíos | 3.1. No almaceno  |
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de crear préstamo|
+|  | 3.3. Volver a la pantalla de crear credito|
 
 
