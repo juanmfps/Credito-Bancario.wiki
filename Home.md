@@ -1,10 +1,10 @@
 
 ### Proyecto Créditos Bancarios
-Esta aplicación se trata en poder calcular el crédito bancario, pago por cuotas mensuales a base de intereses con diferentes tasas de interés
+Esta aplicación trata en poder calcular el crédito bancario y su pago por cuotas mensuales con diferentes tasas de interés; también permitir ver al usuario la información de su pago
 
-La aplicación es versión Stand-alone que gestiona prestamos bancarios. 
+La aplicación es versión Stand-alone que gestiona creditos bancarios. 
 
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
-
+| JUnit |5.0|
