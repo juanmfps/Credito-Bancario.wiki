@@ -8,3 +8,4 @@ La aplicación es versión Stand-alone que gestiona creditos bancarios.
 |------|-----|
 | JDK |1.8 o superior|
 | JUnit |5.0|
+| Gestor de archivos |1.0|
