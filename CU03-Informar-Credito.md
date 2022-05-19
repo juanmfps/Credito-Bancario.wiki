@@ -2,7 +2,7 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Avila - 15/05/2022 |
-| Nombre | Informacion del Usuario |
+| Nombre | Informar Credito|
 | Descripción |En este campo el sistema le brindara al usuario toda la informacion correspondiente al credito como, cuantas cuotas debe, cuantas cuotas ya estan pagas, el interes que se le aplica a su credito y su informacion personal digitada en la primer ventana; este campo se podra verificar por medio de la cedula de ciudadania de cada usuario. |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
@@ -25,4 +25,4 @@
 | -----| ---- |
 | 3. Los datos no son vacíos | 3.1. No almaceno  |
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de "INFO USUARIO".|
+|  | 3.3. Volver a la pantalla de Informar Credito.|
